@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: pip install -e ".[dev]"
+      # tests/test_skseal_bridge.py needs skseal, which is not a declared
+      # dependency; it is on PyPI since 2026-12-17 (ci.yml still uses git main).
+      - run: pip install "skseal>=0.1.0"
       - run: python -m pytest tests/ -v
 
   publish-pypi:
