@@ -57,10 +57,10 @@ A profile is just JSON — keys are matched to PDF field names after normalizati
 
 ```json
 {
-  "Given Name Text Box": "David",
-  "Family Name Text Box": "Knestrick",
-  "Address 1 Text Box": "8 Linden St",
-  "City Text Box": "Norwalk",
+  "Given Name Text Box": "Alex",
+  "Family Name Text Box": "Smith",
+  "Address 1 Text Box": "1 Example St",
+  "City Text Box": "Springfield",
   "Driving License Check Box": true,
   "Gender List Box": "Man"
 }
